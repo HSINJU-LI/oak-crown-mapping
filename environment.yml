@@ -1,0 +1,38 @@
+name: notebook_py311
+channels:
+  - conda-forge
+dependencies:
+  - dask
+  - dask-geopandas
+  - dask-ml
+  - gdal
+  - geopandas
+  - h5py
+  - jupyterlab
+  - matplotlib
+  - netcdf4
+  - numpy
+  - pandas
+  - pyproj
+  - python=3.11
+  - rasterio
+  - rioxarray
+  - rtree
+  - scipy
+  - seaborn
+  - tqdm
+  - xarray
+  - zarr
+  - pip:
+    - colorcet==3.1.0
+    - exactextract==0.2.2
+    - geocube==0.7.1
+    - imblearn==0.0
+    - prismdata==0.0.1
+    - pygam==0.11.0
+    - scikit-image==0.25.2
+    - shap==0.50.0
+    - spectral-util==0.0.1
+    - xgboost==3.0.5
+    - xvec==0.5.0
+
