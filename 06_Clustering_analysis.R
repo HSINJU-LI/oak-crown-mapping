@@ -523,23 +523,23 @@ df_complete <- df[complete.cases(df), ]
 library(usdm)
 vif(df_complete)
 
-# VIF result
-Variables       VIF
-1         dem  8.787347
-2       slope 14.729897
-3         twi  3.325696
-4  global_irr  8.492922
-5         aet  2.393598
-6         pet  2.996235
-7         cwd  2.231826
-8         str  1.724294
-9        bio1  6.813773
-10       bio4 12.071878
-11      bio15  1.857729
-12 aspect_sin  1.043968
-13 aspect_cos  1.267914
-14  soil_sand  1.788004
-15  soil_clay  1.533088
+# VIF result (Table A.3)
+#Variables       VIF
+#1         dem  8.787347
+#2       slope 14.729897
+#3         twi  3.325696
+#4  global_irr  8.492922
+#5         aet  2.393598
+#6         pet  2.996235
+#7         cwd  2.231826
+#8         str  1.724294
+#9        bio1  6.813773
+#10       bio4 12.071878
+#11      bio15  1.857729
+#12 aspect_sin  1.043968
+#13 aspect_cos  1.267914
+#14  soil_sand  1.788004
+#15  soil_clay  1.533088
 
 #check the points and env factors overlap
 plot(cov_im_270$soil_sand)
